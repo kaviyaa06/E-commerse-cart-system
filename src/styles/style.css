@@ -1,0 +1,233 @@
+/* 🌷 GENERAL STYLING */
+body {
+  background: linear-gradient(135deg, #ffd6ec, #fff0f5, #f8d7ff);
+  font-family: 'Comic Neue', cursive;
+  color: #5c3d5b;
+  overflow-x: hidden;
+  animation: gradientShift 10s infinite alternate;
+  margin: 0;
+  padding: 0;
+}
+
+@keyframes gradientShift {
+  from { background-position: 0% 50%; }
+  to { background-position: 100% 50%; }
+}
+
+h1, h2 {
+  text-align: center;
+  color: #ff69b4;
+  text-shadow: 2px 2px #fff;
+}
+
+/* 🛍 PRODUCT GRID */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(255, 182, 193, 0.5);
+  transition: transform 0.3s;
+  padding: 1em;
+  text-align: center;
+  animation: floating 4s ease-in-out infinite;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+  background: #ffe4f1;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+@keyframes floating {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* 💕 BUTTONS */
+.btn {
+  background-color: #ff85c1;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  padding: 0.6em 1.2em;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  background-color: #ffb6c1;
+  transform: translateY(-2px);
+}
+
+/* 🛒 CART */
+.cart {
+  background: rgba(255, 240, 245, 0.9);
+  border-radius: 20px;
+  padding: 1.5em;
+  max-width: 500px;
+  margin: 2em auto;
+  box-shadow: 0 4px 20px rgba(255, 192, 203, 0.5);
+}
+
+.cart ul {
+  list-style: none;
+  padding: 0;
+}
+
+.cart li {
+  margin: 0.5em 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 💌 CHECKOUT FORM */
+.checkout-form {
+  background: rgba(255, 240, 245, 0.9);
+  border-radius: 20px;
+  padding: 1.5em;
+  max-width: 400px;
+  margin: 2em auto;
+  box-shadow: 0 4px 20px rgba(255, 192, 203, 0.5);
+}
+
+.checkout-form input,
+.checkout-form textarea {
+  width: 100%;
+  margin-bottom: 1em;
+  border: 2px solid #ffc0cb;
+  border-radius: 8px;
+  padding: 0.8em;
+  background: #fff0f6;
+}
+
+.error {
+  color: #ff3366;
+  font-size: 0.9em;
+  margin-top: -0.5em;
+  margin-bottom: 0.5em;
+}
+
+/* ☁️ FLOATING HEARTS & CLOUDS */
+.floating-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.heart, .cloud {
+  position: absolute;
+  animation: float 12s infinite linear;
+  opacity: 0.6;
+}
+
+.heart {
+  color: #ffb6c1;
+  font-size: 2rem;
+}
+
+.cloud {
+  font-size: 3rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh) translateX(0); opacity: 0; }
+  10% { opacity: 0.8; }
+  100% { transform: translateY(-10vh) translateX(30px); opacity: 0; }
+}
+
+/* 🌸 SPLASH SCREEN */
+.splash-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #ffd6ec, #fff0f5, #f8d7ff);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  animation: fadeIn 1s ease forwards;
+}
+
+.splash-title {
+  font-family: 'Comic Neue', cursive;
+  font-size: 2.2rem;
+  color: #ff69b4;
+  text-shadow: 2px 2px #fff;
+  animation: popIn 1s ease-in-out;
+}
+
+.splash-sub {
+  color: #ff8fab;
+  margin-top: 0.5em;
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+.fade-out {
+  animation: fadeOut 1s ease forwards;
+}
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fadeOut { from { opacity: 1; } to { opacity: 0; visibility: hidden; } }
+@keyframes popIn { 0% { transform: scale(0.8); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+/* 💕 Floating Background Hearts and Clouds 💕 */
+.floating-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.heart, .cloud {
+  position: absolute;
+  animation: float 12s infinite linear;
+  opacity: 0.6;
+}
+
+.heart {
+  color: #ffb6c1;
+  font-size: 2rem;
+}
+
+.cloud {
+  font-size: 3rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(100vh) translateX(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-10vh) translateX(30px);
+    opacity: 0;
+  }
+}
