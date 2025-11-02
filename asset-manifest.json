@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/E-commerse-cart-system/static/css/main.44e2bd5c.css",
+    "main.js": "/E-commerse-cart-system/static/js/main.68712b3a.js",
+    "index.html": "/E-commerse-cart-system/index.html",
+    "main.44e2bd5c.css.map": "/E-commerse-cart-system/static/css/main.44e2bd5c.css.map",
+    "main.68712b3a.js.map": "/E-commerse-cart-system/static/js/main.68712b3a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.44e2bd5c.css",
+    "static/js/main.68712b3a.js"
+  ]
+}
